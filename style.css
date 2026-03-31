@@ -1,0 +1,62 @@
+*{
+    border: 0px;
+}
+
+.headline{
+    margin-top: 100px;
+    text-align: center;
+}
+
+.canvas{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px;
+    margin: 50px;
+}
+
+.button{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black; 
+}
+
+#black {
+    background-color: black;
+}
+#red {
+    background-color: red;
+}
+#green {
+    background-color: green;
+}
+#blue{
+    background-color: blue;
+}
+#orange {
+    background-color: orange;
+}
+#cyan {
+    background-color: cyan;
+}
+#pink {
+    background-color: pink;
+}
+#purple {
+    background-color: purple;
+}
+
+.comment{
+    text-align: center;
+    text-decoration: wavy;
+
+}
+footer{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1rem;
+    font-weight: 500;
+    position: fixed;
+    bottom: 0%;
+    width: 100%;
+    text-align: center;
+}
